@@ -1,0 +1,43 @@
+
+╭─────────────────────────────────────────╮
+│ MiMo Smart Commit                       │
+│ AI-Powered Git Commit Message Generator │
+│ Powered by Xiaomi MiMo-V2.5            │
+╰─────────────────────────────────────────╯
+
+📂 Repository: /home/user/my-project
+📝 Staged files: auth.py (new file)
+📊 Changes: +38 lines added
+
+╭────────────────────────────── Git Diff Preview ──────────────────────────────╮
+│ + import jwt, bcrypt                                                         │
+│ + def hash_password(password: str) -> str:                                   │
+│ + def verify_password(password: str, hashed: str) -> bool:                   │
+│ + def create_token(user_id: int, email: str) -> str:                         │
+│ + def decode_token(token: str) -> dict:                                      │
+│   ... (38 lines total)                                                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+⠴ Sending diff to MiMo-V2.5 API...
+✓ Response received (847 tokens used)
+
+╭──────────────────────── ✨ Generated Commit Message ─────────────────────────╮
+│ feat(auth): add user authentication module with JWT tokens                   │
+│                                                                              │
+│ - Add password hashing with bcrypt                                           │
+│ - Add JWT token creation with configurable expiry                            │
+│ - Add token decode/validation with error handling                            │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Use this commit message? [y/n]: y
+
+✓ Committed successfully!
+  → git commit -m 'feat(auth): add user authentication module with JWT tokens'
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Session Stats                                                                │
+│ ├── Model: MiMo-V2.5                                                        │
+│ ├── Tokens used: 847 (input: 612, output: 235)                              │
+│ ├── Response time: 1.8s                                                     │
+│ └── Cost: Free (MiMo Orbit 100T Grant)                                      │
+╰──────────────────────────────────────────────────────────────────────────────╯
